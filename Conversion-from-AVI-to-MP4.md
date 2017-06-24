@@ -1,5 +1,7 @@
 # Summary
-This is just a PowerShell wrapper over the [Handbrake CLI](https://handbrake.fr/rotation.php?file=HandBrakeCLI-1.0.7-win-x86_64.zip).
+This script converts AVI files to MP4, in order to save space (typically by a factor of 10 on larger files), at the cost of a very small reduction in quality.
+
+It is a PowerShell wrapper over the [Handbrake CLI](https://handbrake.fr/rotation.php?file=HandBrakeCLI-1.0.7-win-x86_64.zip).
 See my wordpress notes on this [here](https://dennisaa.wordpress.com/2017/06/11/powershell-avi-to-mp4-conversion-and-related/).
 
 # Assumptions
