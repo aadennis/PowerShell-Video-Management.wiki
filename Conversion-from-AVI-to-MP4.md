@@ -21,6 +21,10 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 1. In that window, press ctrl-a to select all the text, and ctrl-c to copy all the text.
 1. Create and edit a file [C:\Handbrake\VideoManagement.ps1], paste the content of the clipboard into the file, save, and exit.
 
+## Converting your files
+1. Create a folder [C:\VideoFiles], and put your AVI files inside that folder. I have put 2 very short AVI files here. You can test with those if you have no AVI files handy.
+
+
 
 
 
