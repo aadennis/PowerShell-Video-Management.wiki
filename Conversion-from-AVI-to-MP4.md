@@ -29,6 +29,13 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 1. The conversion has now started. After a few seconds, or a few minutes, depending on the size of your files, you will start to see a collection of .mp4 files appear in the folder [c:\VideoFiles], with the same name as the original avi, but with a .mp4 extension.
 * Note that a) it does not find any .avi files to convert, or b) the conversion has already been done, then it will just finish silently.
 
+## Checking
+
+If all has gone well, and if you have followed my locations, and used my test AVI files, that I would expect your folders to look like this:
+
+
+
+
 
 
 
