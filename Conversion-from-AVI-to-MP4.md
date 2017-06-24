@@ -32,7 +32,7 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 ## Checking
 
 If all has gone well, and if you have followed my locations, and used my test AVI files, that I would expect your folders to look like this:
-
+[[Images/mp4con01.jpg]]
 
 
 
