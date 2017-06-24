@@ -15,6 +15,9 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 1. Extract the content of the zip file  to any location
 1. The extraction will have revealed a file [HandBrakeCLI.exe]. Save that into the folder you created in the first step [C:\Handbrake]
 
+## PowerShell setup
+1. 
+
 
 
 
