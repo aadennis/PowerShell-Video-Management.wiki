@@ -17,7 +17,8 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 
 ## PowerShell setup
 1. From your Windows Search icon, type [PowerShell]: this will display [Windows PowerShell ISE]. Right click, and select [Pin to taskbar]
-1. 
+1. To download the PowerShell script that does the batch conversion, first click [here](https://raw.githubusercontent.com/aadennis/PowerShell-Video-Management/master/VideoManagement.ps1).
+1. In that window, press Ctrl-a to select all the text, 
 
 
 
