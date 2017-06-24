@@ -29,7 +29,7 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 1. Inside that editor, go to File/Open/[C:\Handbrake\VideoManagement.ps1]
 1. Still inside the editor, from the icons along the top, click the larger of the 2 green play buttons 
 1. The conversion has now started. After a few seconds, or a few minutes, depending on the size of your files, you will start to see a collection of .mp4 files appear in the folder [c:\VideoFiles], with the same name as the original avi, but with a .mp4 extension.
-* Note that a) it does not find any .avi files to convert, or b) the conversion has already been done, then it will just finish silently.
+* Note that if a) it does not find any .avi files to convert, or b) the conversion has already been done, then it will just finish silently.
 
 ## Checking
 
