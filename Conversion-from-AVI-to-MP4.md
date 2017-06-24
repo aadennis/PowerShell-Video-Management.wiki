@@ -24,6 +24,11 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 ## Converting your files
 1. Create a folder [C:\VideoFiles], and put your AVI files inside that folder. _I have put 2 very short AVI files [here](https://github.com/aadennis/PowerShell-Video-Management/tree/master/SampleAviSet). You can test with those if you have no other AVI files handy._
 1. Click on the PowerShell icon in the taskbar - this opens the PowerShell full-screen editor
+1. Inside that editor, go to File/Open/[C:\Handbrake\VideoManagement.ps1]
+1. Still inside the editor, from the icons along the top, click the larger of the 2 green play buttons 
+1. The conversion has now started. After a few seconds, or a few minutes, depending on the size of your files, you will start to see a collection of .mp4 files appear in the folder [c:\VideoFiles], with the same name as the original avi, but with a .mp4 extension.
+Note tat a) it does not find any .avi files to convert, or b) the conversion has already been done, then it will just finish silently.
+
 
 
 
