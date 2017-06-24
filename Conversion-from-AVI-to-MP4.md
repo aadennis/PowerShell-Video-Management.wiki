@@ -16,7 +16,7 @@ My aim is that folks can make use of this without any knowledge of PowerShell, a
 1. The extraction will have revealed a file [HandBrakeCLI.exe]. Save that into the folder you created in the first step [C:\Handbrake]
 
 ## PowerShell setup
-1. From your Search icon type [PowerShell]: this will display [Windows PowerShell ISE]. Right click, and select [Pin to Taskbar]
+1. From your Windows Search icon, type [PowerShell]: this will display [Windows PowerShell ISE]. Right click, and select [Pin to Taskbar]
 
 
 
